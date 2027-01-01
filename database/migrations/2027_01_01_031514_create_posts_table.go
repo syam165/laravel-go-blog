@@ -15,6 +15,6 @@ func createPostsTable(ctx context.Context) error {
 		table.Timestamp("published_at").Nullable()
 		table.Timestamps()
 
-		table.Index("category", "published_at")
+		table.Index("published_at")
 	})
 }
